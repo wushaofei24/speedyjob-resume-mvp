@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+}
+body {
+  background: #f6f7f9;
+  padding: 30px;
+}
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #1a2b48;
+}
+.form-box {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  margin-bottom: 24px;
+}
+label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 500;
+}
+select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+button {
+  margin-top: 16px;
+  width: 100%;
+  padding: 14px;
+  background: #3b72f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.result-box {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+.score-section {
+  margin-bottom: 24px;
+}
+.totalScore {
+  font-size: 24px;
+  font-weight: bold;
+  color: #3b72f6;
+}
+.dim-scores {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.suggestion-section {
+  line-height: 1.7;
+}
+.highlight {
+  background: #fff3cd;
+  padding: 2px 4px;
+  border-radius: 3px;
+}

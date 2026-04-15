@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>SpeedyJob AI 简历优化</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>SpeedyJob · AI 简历智能优化</h1>
+
+    <div class="form-box">
+      <label>目标岗位：</label>
+      <select id="jobType">
+        <option value="ai_engineer">AI开发/大模型工程师</option>
+        <option value="engineer">后端/软件开发工程师</option>
+        <option value="general">综合岗位</option>
+      </select>
+
+      <label>粘贴你的简历内容：</label>
+      <textarea id="resumeText" rows="12" placeholder="请输入简历内容..."></textarea>
+
+      <button id="optimizeBtn">开始 AI 优化</button>
+    </div>
+
+    <div class="result-box" id="resultBox" style="display:none">
+      <div class="score-section">
+        <h3>简历完整度评分：<span id="totalScore">0</span>/100</h3>
+        <div class="dim-scores">
+          <div>工作经历：<span id="score1"></span></div>
+          <div>项目描述：<span id="score2"></span></div>
+          <div>技能匹配：<span id="score3"></span></div>
+          <div>格式规范：<span id="score4"></span></div>
+        </div>
+      </div>
+
+      <div class="suggestion-section">
+        <h3>优化建议</h3>
+        <div id="suggestionContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
